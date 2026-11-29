@@ -8,8 +8,15 @@
   "mapsUrl": "https://www.google.com/search?hl=en-RS&sxsrf=ANbL-n7gTCzc9v6u6MrF8nuVLF17pa6vBQ:1776320184280&si=AL3DRZEsmMGCryMMFSHJ3StBhOdZ2-6yYkXd_doETEE1OR-qOUTQP3UtqX6Y4VENq9ojIHE0OjqA95Jr7VQu8fJ3H5Myl5y5I8HjXhoQR581dCp5b9B--ErJrrwD1AvEvCDzfrRIzoWCkb95Bj20Xwm7w7-CFcyPSp-_QhHt0Fm-i-21npu9KZI%3D&q=Ro%C4%91endaonica+Laser+Tag+Beograd+Predator+Reviews",
   "writeReviewUrl": "https://search.google.com/local/writereview?placeid=ChIJOwZcgiN7WkcRmm9_z6gRLOE",
   "averageRating": 4.9,
-  "totalReviews": 314,
+  "totalReviews": 315,
   "reviews": [
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xOb1RXMUhaRTVRYUU5eVIyczVZa1Z1VUdkWVdHYxAB",
+      "author": "Aleksandra",
+      "rating": 5,
+      "isoDate": "2026-11-29T12:46:59Z",
+      "text": "Divno osoblje,sjajna organizacija i ozbiljan provod!!! Hvala celom timu,ostanite takvi♡♡♡♡!"
+    },
     {
       "id": "Ci9DQUlRQUNvZENodHljRjlvT21weVQzSndNRTlOU25KaFEyRmhRV1pUVkZCalIyYxAB",
       "author": "Petar Čukanović",
@@ -142,17 +149,10 @@
       "rating": 5,
       "isoDate": "2026-09-06T11:31:27Z",
       "text": "Sjajna zabava!😊 Izuzetno profesionalno i ljubazno osoblje! 😊👏👏👏👏 Za svaku preporuku za slavljenje rođendana ili dnevnu zabavu. Mogu i mlađa deca, devojčice, osoblje sve prilagodi😊 Još jednom hvala osoblju na jednom od najboljih rođendana!!!🥰"
-    },
-    {
-      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xwQlRHMHdRbmRyTTJweFNWTkphVkJ0V0dwdk5HYxAB",
-      "author": "Marius Cornel",
-      "rating": 5,
-      "isoDate": "2026-09-03T18:21:50Z",
-      "text": "Esperienza fantastica! Se cercate un posto diverso dal solito per divertirvi con gli amici, questo è sicuramente il posto giusto. Il laser tag è organizzato benissimo, l’arena è bellissima e durante la partita non smetti mai di divertirti. Una delle migliori attività che abbiamo provato a Belgrado. Consigliatissimo, ci torneremo presto! 👏🔥"
     }
   ],
   "reviewCounts": {
-    "place_info": 314
+    "place_info": 315
   },
   "lastFill": "2026-11-02T09:12:17.285Z"
 }
