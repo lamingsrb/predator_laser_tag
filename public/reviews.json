@@ -8,8 +8,29 @@
   "mapsUrl": "https://www.google.com/search?hl=en-RS&sxsrf=ANbL-n7gTCzc9v6u6MrF8nuVLF17pa6vBQ:1776320184280&si=AL3DRZEsmMGCryMMFSHJ3StBhOdZ2-6yYkXd_doETEE1OR-qOUTQP3UtqX6Y4VENq9ojIHE0OjqA95Jr7VQu8fJ3H5Myl5y5I8HjXhoQR581dCp5b9B--ErJrrwD1AvEvCDzfrRIzoWCkb95Bj20Xwm7w7-CFcyPSp-_QhHt0Fm-i-21npu9KZI%3D&q=Ro%C4%91endaonica+Laser+Tag+Beograd+Predator+Reviews",
   "writeReviewUrl": "https://search.google.com/local/writereview?placeid=ChIJOwZcgiN7WkcRmm9_z6gRLOE",
   "averageRating": 4.9,
-  "totalReviews": 330,
+  "totalReviews": 333,
   "reviews": [
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21SV1gzSmZkRE5oVUcxcU5td3lValpsWlRCaU5HYxAB",
+      "author": "Tijana Janicijevic",
+      "rating": 5,
+      "isoDate": "2026-12-12T17:34:10Z",
+      "text": "Sjajna zabava za decu uzrasta 8 godina. Slavili smo sinu rodjendan I sve je proslo sjajno. Sve pohvale od nas."
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pab2QzWlhSREZQUTI1MGJVaHdkMWgwVlVVMmJXYxAB",
+      "author": "Darko Đaković",
+      "rating": 5,
+      "isoDate": "2026-12-12T15:43:51Z",
+      "text": "Odlično proveden rodjendan Hvala na svamu"
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21wak1YWmljME0xZVhkdE9HYzROR1ozTFVwR1ZWRRAB",
+      "author": "Ana Miljkovic",
+      "rating": 5,
+      "isoDate": "2026-12-12T13:18:19Z",
+      "text": "Sve pohvale i preporuke! Ljubazni, organizovani, neposredni sa decom. Uslužni i predusretljivi! Deca oduševljena!"
+    },
     {
       "id": "Ci9DQUlRQUNvZENodHljRjlvT2poTE1GaHllRGQ0TWt4UVdVNUZhamt4UmxRM1ZrRRAB",
       "author": "Brankica Mitrovic",
@@ -128,31 +149,10 @@
       "rating": 5,
       "isoDate": "2026-11-01T14:26:54Z",
       "text": "Želim da pohvalim ekipu Laser Neon Predator na izuzetnoj organizaciji! Oduševljena sam celokupnim pristupom, ljubaznošću, profesionalnošću i atmosferom koju su stvorili. Sve je bilo savršeno organizovano, a najvažnije od svega je što su deca zaista uživala, bila nasmejana i puna utisaka. ❤️ Hvala vam na divnom iskustvu, energiji i trudu koji ulažete da deci priredite nezaboravnu zabavu. Sve pohvale i iskrena preporuka! Vidimo se ponovo! 🥳👏"
-    },
-    {
-      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tGdVUyOU9hRk5pTFc5bVUxQnBSMHRmTnpCSWRGRRAB",
-      "author": "Ivica Gavrilovic",
-      "rating": 5,
-      "isoDate": "2026-10-22T18:15:30Z",
-      "text": "Bili smo u Predator Laser Tag-u u Mirijevu, a dolazimo sa Vračara. Baš smo se lepo proveli, igra je zanimljiva i ima dosta adrenalina. Osoblje je ljubazno i sve lepo objasni, tako da je zabava zagarantovana. Super mesto za druženje i malo drugačiju zabavu. Sve pohvale, sigurno dolazimo ponovo! 😊"
-    },
-    {
-      "id": "Ci9DQUlRQUNvZENodHljRjlvT214cFZteERiWFZ6Umt4MFoyUnJSbEZ2ZGxOaGIyYxAB",
-      "author": "Dušan Dinić",
-      "rating": 5,
-      "isoDate": "2026-10-22T17:43:03Z",
-      "text": "Slavili smo rođendan za sina od 8 godina i klinci su oduševljeni Laser Tag-om, animacija je bila sjajna. Za nas roditelje koji smo dolazili sa Palilule ogroman plus je što igraonica u Mirijevu ima svoj parking za auta, tako da je sve prošlo bez stresa. Sve preporuke!"
-    },
-    {
-      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xWSVowNHpWRFJJVkUxVFltWmFiRkJ6VkhsMU5rRRAB",
-      "author": "Kvantna Chestica",
-      "rating": 5,
-      "isoDate": "2026-10-17T15:14:01Z",
-      "text": "Prelep rodjendan, deca su odusevljena, osoblje mnogo ljubazno i zaista su se potrudili da se i mala deca osecaju ukljuceno i zabave. Svaka preporuka, ako zelite sjajno laser tag iskustvo. Zao nam je samo sto nismo i mi odrasli mogli da uhvatimo red da odigramo jednu partiju. Docicemo opet, sigurno!"
     }
   ],
   "reviewCounts": {
-    "place_info": 330
+    "place_info": 333
   },
   "lastFill": "2026-11-02T09:12:17.285Z"
 }
