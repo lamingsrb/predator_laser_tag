@@ -8,8 +8,15 @@
   "mapsUrl": "https://www.google.com/search?hl=en-RS&sxsrf=ANbL-n7gTCzc9v6u6MrF8nuVLF17pa6vBQ:1776320184280&si=AL3DRZEsmMGCryMMFSHJ3StBhOdZ2-6yYkXd_doETEE1OR-qOUTQP3UtqX6Y4VENq9ojIHE0OjqA95Jr7VQu8fJ3H5Myl5y5I8HjXhoQR581dCp5b9B--ErJrrwD1AvEvCDzfrRIzoWCkb95Bj20Xwm7w7-CFcyPSp-_QhHt0Fm-i-21npu9KZI%3D&q=Ro%C4%91endaonica+Laser+Tag+Beograd+Predator+Reviews",
   "writeReviewUrl": "https://search.google.com/local/writereview?placeid=ChIJOwZcgiN7WkcRmm9_z6gRLOE",
   "averageRating": 4.9,
-  "totalReviews": 334,
+  "totalReviews": 336,
   "reviews": [
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2s1cVdVcDRXVWRuYjBkUFJrWnNZWFJhZVZadFprRRAB",
+      "author": "Ivana PD",
+      "rating": 5,
+      "isoDate": "2026-12-20T23:16:32Z",
+      "text": "Super provod za decu! Ljubazno osoblje, lepa atmosfera. Zadovoljni i deca i roditelji. Za svaku preporuku. 🎉"
+    },
     {
       "id": "Ci9DQUlRQUNvZENodHljRjlvT25kdlNtd3lORUZvY0RkSWNqSjJZbXgwVFRoVlNsRRAB",
       "author": "Marija Milićević",
@@ -142,17 +149,10 @@
       "rating": 5,
       "isoDate": "2026-11-04T09:10:19Z",
       "text": "Sjajan rođendan, deca uzrasta oko 9 godina su ponela divno iskustvo sa laser taga. Jedan od najboljih rođendana kada se pogledaju sve dostupne opcije. Posebo ističem ljubaznost osoblja koje vodi igraonicu, treba se izboriti sa hordom malih galamdžija - a sve to sa osmehom na licu."
-    },
-    {
-      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tRdGR6aGthWGxZVUZGbFYzRmhRalJWTXpCV01WRRAB",
-      "author": "Maja Pusonja",
-      "rating": 5,
-      "isoDate": "2026-11-01T17:48:36Z",
-      "text": "Sve pohvale za Vas! Odlicna zabava, za decu pravo uzivanje, prelepa igra puna radosti i smeha.. Osoblje ljubazno, strpljivo i posveceno.. Preporuka!"
     }
   ],
   "reviewCounts": {
-    "place_info": 334
+    "place_info": 336
   },
   "lastFill": "2026-11-02T09:12:17.285Z"
 }
