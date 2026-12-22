@@ -8,8 +8,15 @@
   "mapsUrl": "https://www.google.com/search?hl=en-RS&sxsrf=ANbL-n7gTCzc9v6u6MrF8nuVLF17pa6vBQ:1776320184280&si=AL3DRZEsmMGCryMMFSHJ3StBhOdZ2-6yYkXd_doETEE1OR-qOUTQP3UtqX6Y4VENq9ojIHE0OjqA95Jr7VQu8fJ3H5Myl5y5I8HjXhoQR581dCp5b9B--ErJrrwD1AvEvCDzfrRIzoWCkb95Bj20Xwm7w7-CFcyPSp-_QhHt0Fm-i-21npu9KZI%3D&q=Ro%C4%91endaonica+Laser+Tag+Beograd+Predator+Reviews",
   "writeReviewUrl": "https://search.google.com/local/writereview?placeid=ChIJOwZcgiN7WkcRmm9_z6gRLOE",
   "averageRating": 4.9,
-  "totalReviews": 336,
+  "totalReviews": 338,
   "reviews": [
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xSRFEwbExWWE14Y1V3MlZIWkpURjlwU2xNeGNrRRAB",
+      "author": "Natasa Milosević",
+      "rating": 5,
+      "isoDate": "2026-12-21T16:04:12Z",
+      "text": "Vrlo smo zadovoljni proslavom rodjendana. Osoblje vrlo prijatno. Za svaku preporuku."
+    },
     {
       "id": "Ci9DQUlRQUNvZENodHljRjlvT2s1cVdVcDRXVWRuYjBkUFJrWnNZWFJhZVZadFprRRAB",
       "author": "Ivana PD",
@@ -142,17 +149,10 @@
       "rating": 5,
       "isoDate": "2026-11-08T12:01:59Z",
       "text": "Sve pohvale za Laser tag Predator. Odličan prostor, jako ljubazno osoblje. Juče smo proslavili sinu 8 rođendan u laser tag i oduševljen je bio kao i drugari. Preporuka 😊"
-    },
-    {
-      "id": "Ci9DQUlRQUNvZENodHljRjlvT25sNlMwWXdhSFJTUjBoYVkwSXRha2wzZVZnNU5XYxAB",
-      "author": "Marko",
-      "rating": 5,
-      "isoDate": "2026-11-04T09:10:19Z",
-      "text": "Sjajan rođendan, deca uzrasta oko 9 godina su ponela divno iskustvo sa laser taga. Jedan od najboljih rođendana kada se pogledaju sve dostupne opcije. Posebo ističem ljubaznost osoblja koje vodi igraonicu, treba se izboriti sa hordom malih galamdžija - a sve to sa osmehom na licu."
     }
   ],
   "reviewCounts": {
-    "place_info": 336
+    "place_info": 338
   },
   "lastFill": "2026-11-02T09:12:17.285Z"
 }
